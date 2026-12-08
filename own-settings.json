@@ -3,12 +3,17 @@
     "editor.fontFamily":                 "'Liberation Mono', 'Droid Sans Mono', 'monospace', monospace",
     "editor.fontSize":                   12,
     "editor.inlineSuggest.enabled":      false,
+
+    "telemetry.telemetryLevel":          "off",
+    "telemetry.feedback.enabled":        false,
+    "telemetry.editStats.enabled":       false,
+
     "files.autoSave":                    "afterDelay",
     "git.openRepositoryInParentFolders": "never",
     "diffEditor.diffAlgorithm":          "advanced",
     "diffEditor.maxComputationTime":     5000,
-"terminal.integrated.shellIntegration.enabled": false,
-"terminal.external.linuxExec":       "konsole",
+    "terminal.integrated.shellIntegration.enabled": true,
+    "terminal.external.linuxExec":       "konsole",
     "workbench.startupEditor":           "none",
     "editor.unicodeHighlight.allowedCharacters": {
         "å": true,
